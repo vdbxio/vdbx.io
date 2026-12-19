@@ -17,6 +17,7 @@ vdbx:
     - url: https://www.crowdsupply.com/voidbox-industries/pwrtool-500
     - url: https://github.com/vdbxio/esphome-configs
     - url: https://github.com/vdbxio/dbus-pwrtool
+    - url: https://link.amazon/B0hFPh3xy
   files:
     - url: /attachments/2024.10-pwrtool-manual.pdf
       name: 2024.10-pwrtool-manual.pdf
